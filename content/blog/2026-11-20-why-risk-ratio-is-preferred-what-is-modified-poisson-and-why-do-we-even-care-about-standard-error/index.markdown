@@ -421,7 +421,7 @@ Now we've seen it! All 4 scenarios with replicates showed pretty convincing evid
 - Other GEE correlations. We only used independence, to match modified Poisson. What about exchangeable?
 - Rescuing log-binomial. We let it fail. Starting values might fix it. Is it the model, or just the algorithm?
 - Risk difference. We only looked at RR. Absolute risk difference often matters more to patients and clinicians.
-
+- Need to try to solving robust/sandwich SE from scratch to know how it actually works
 
 ## Lessons learnt {#lessons}
 - learnt what modified poisson with robust SE is
